@@ -1,0 +1,1 @@
+{"question": "What is the capital of France?", "context": "The capital of France is Paris. The city is located on the Seine River.", "answer": "Paris", "start_char": 25, "end_char": 30, "max_length": 128, "model_path": "result/experiment2_finetuning/max_length_128/model"}

@@ -1,0 +1,3 @@
+Model,EM,F1
+Keyword overlap baseline,0.4,19.43678447974198
+Fine-tuned Transformer (max_length=128),17.9,27.56242104549173
